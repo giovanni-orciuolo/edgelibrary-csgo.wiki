@@ -4,4 +4,4 @@ Here you can find specific explanation for every function present in the EdgeLib
 
 Actual stuff you can find in the Wiki:
 
-[MemoryManage](https://github.com/DoubleHub/EdgeLibrary/wiki/MemoryManager/)
+[MemoryManager](https://github.com/DoubleHub/EdgeLibrary/wiki/MemoryManager/)
